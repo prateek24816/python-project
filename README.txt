@@ -12,13 +12,8 @@ Folder layout
   libs/        win/ linux/ mac/  (filled automatically)
 
 How to run
-in a terminal:  python game/ai.py
+in a terminal:  python game/main.py
 
-First run: if libs/ is empty for this system, the game runs the installer and
-downloads what it needs (internet needed once).
-
-To prepare a fully offline folder for ALL systems before sharing:
-  python installers/installer.py
 
 Start menu: 1 = Player vs Computer (you are White), 2 = Computer vs Computer (choose a heuristic for each side).
 Controls: click a piece, then a square. ESC = back to the menu. F or F11 = fullscreen. SPACE = play again after game over.
